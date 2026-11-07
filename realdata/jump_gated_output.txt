@@ -1,0 +1,40 @@
+=== Level jumps (Theorem 2): band scan vs plain scan, common threshold = plain scan's calibrated threshold; days ===
+streams 30 runs 5136 (stream x arm x k x onset); Lambda = 20 w, L_+ = L_- = 10 w
+worst    k=2: n* 20.0 [20.0, 20.0] (n=856) | band(burst)-plain 18.0 [14.0, 20.0] (n=808) ratio 0.90 [0.70, 1.00] (n=808) | band(plain)-plain 10.0 [8.0, 12.0] (n=813) ratio 0.50 [0.40, 0.60] (n=813) | plain(burst)-plain 7.0 [4.0, 9.0] (n=816) | own thresholds: band(burst)-plain 0.0 [-2.0, 2.0] (n=824)
+          delays: plain 35.0 [26.0, 50.0] (n=826) band 45.0 [36.0, 64.0] (n=813) band+burst 53.0 [44.0, 70.0] (n=808) plain+burst 43.0 [35.0, 59.0] (n=816); detected plain 0.96 band+burst 0.94; x_common 27.5 x_band_own 6.6; no-fault alarm within 400 days: plain 0.13 band 0.10
+worst    k=3: n* 10.0 [10.0, 10.0] (n=856) | band(burst)-plain 9.0 [8.0, 10.0] (n=835) ratio 0.90 [0.80, 1.00] (n=835) | band(plain)-plain 5.0 [4.0, 6.0] (n=838) ratio 0.50 [0.40, 0.60] (n=838) | plain(burst)-plain 4.0 [3.0, 5.0] (n=839) | own thresholds: band(burst)-plain 2.0 [1.0, 4.0] (n=840)
+          delays: plain 22.0 [16.0, 30.0] (n=844) band 26.0 [22.0, 36.0] (n=838) band+burst 31.0 [26.0, 40.0] (n=835) plain+burst 26.0 [21.0, 34.5] (n=839); detected plain 0.99 band+burst 0.98; x_common 28.1 x_band_own 12.7; no-fault alarm within 400 days: plain 0.13 band 0.09
+worst    k=5: n* 5.0 [5.0, 5.0] (n=856) | band(burst)-plain 5.0 [4.0, 5.0] (n=848) ratio 1.00 [0.80, 1.00] (n=848) | band(plain)-plain 3.0 [2.0, 3.0] (n=850) ratio 0.60 [0.40, 0.60] (n=850) | plain(burst)-plain 2.0 [2.0, 3.0] (n=850) | own thresholds: band(burst)-plain 1.0 [1.0, 2.0] (n=850)
+          delays: plain 13.0 [10.0, 18.0] (n=850) band 16.0 [12.0, 21.0] (n=850) band+burst 18.0 [15.0, 23.0] (n=848) plain+burst 15.0 [12.0, 20.0] (n=850); detected plain 0.99 band+burst 0.99; x_common 28.4 x_band_own 14.3; no-fault alarm within 400 days: plain 0.10 band 0.17
+   per-stream median ratio k=2: with burst 0.86 [0.80, 0.93] (n=30); without burst 0.50 [0.50, 0.55] (n=30)
+   per-stream median ratio k=3: with burst 0.90 [0.90, 1.00] (n=30); without burst 0.50 [0.50, 0.50] (n=30)
+   per-stream median ratio k=5: with burst 1.00 [0.80, 1.00] (n=30); without burst 0.50 [0.40, 0.60] (n=30)
+natural  k=2: n* 13.3 [12.5, 14.2] (n=856) | band(burst)-plain 13.0 [11.0, 15.0] (n=820) ratio 1.00 [0.85, 1.11] (n=820) | band(plain)-plain 8.0 [6.0, 9.0] (n=826) ratio 0.58 [0.44, 0.68] (n=826) | plain(burst)-plain 6.0 [4.0, 7.0] (n=826) | own thresholds: band(burst)-plain 2.0 [0.0, 5.0] (n=831)
+          delays: plain 28.0 [23.0, 39.0] (n=837) band 35.0 [31.0, 46.0] (n=826) band+burst 42.0 [36.0, 53.2] (n=820) plain+burst 34.0 [29.0, 45.0] (n=826); detected plain 0.98 band+burst 0.96; x_common 35.6 x_band_own 13.6; no-fault alarm within 400 days: plain 0.13 band 0.10
+natural  k=3: n* 8.0 [7.7, 8.3] (n=856) | band(burst)-plain 8.0 [7.0, 9.0] (n=840) ratio 0.99 [0.83, 1.09] (n=840) | band(plain)-plain 4.0 [3.0, 5.0] (n=842) ratio 0.52 [0.40, 0.62] (n=842) | plain(burst)-plain 4.0 [3.0, 4.0] (n=842) | own thresholds: band(burst)-plain 3.0 [1.0, 4.0] (n=842)
+          delays: plain 19.0 [16.0, 26.0] (n=845) band 23.0 [21.0, 31.0] (n=842) band+burst 27.0 [24.0, 35.0] (n=840) plain+burst 23.0 [20.0, 30.0] (n=842); detected plain 0.99 band+burst 0.98; x_common 36.2 x_band_own 19.8; no-fault alarm within 400 days: plain 0.13 band 0.08
+natural  k=5: n* 4.4 [4.3, 4.5] (n=856) | band(burst)-plain 4.0 [4.0, 5.0] (n=850) ratio 0.93 [0.88, 1.13] (n=850) | band(plain)-plain 2.0 [2.0, 3.0] (n=850) ratio 0.46 [0.44, 0.67] (n=850) | plain(burst)-plain 2.0 [2.0, 2.0] (n=850) | own thresholds: band(burst)-plain 1.0 [1.0, 2.0] (n=850)
+          delays: plain 13.0 [10.0, 18.0] (n=852) band 15.0 [13.0, 20.0] (n=850) band+burst 17.0 [15.0, 22.0] (n=850) plain+burst 15.0 [13.0, 19.0] (n=850); detected plain 1.00 band+burst 0.99; x_common 36.7 x_band_own 21.6; no-fault alarm within 400 days: plain 0.08 band 0.13
+   per-stream median ratio k=2: with burst 0.99 [0.97, 1.04] (n=30); without burst 0.58 [0.54, 0.61] (n=30)
+   per-stream median ratio k=3: with burst 0.99 [0.95, 1.01] (n=30); without burst 0.52 [0.50, 0.55] (n=30)
+   per-stream median ratio k=5: with burst 0.93 [0.91, 1.09] (n=30); without burst 0.46 [0.45, 0.48] (n=30)
+
+=== Gated delta (Theorem 5): natural base, calibrated alarm x_cal, gate x_g = 0.75 x_cal, cap c = w, alpha = 0.1 ===
+streams 30 runs 2403 x_cal median 37.1 x_g median 27.9
+k=2: delay 28.0 [23.0, 40.0] (n=801), k*(w) 44.3 [34.0, 55.6] (n=801), detected 1.00
+   open steps to alarm 23.0 [18.0, 34.0] (n=801) mean 26.5 max 72; bound(w) 45.3 [33.1, 60.0] (n=801); bound(a) 33.0 [25.8, 42.0] (n=801); tau_g(w) 36.6 [28.0, 45.9] (n=801); share of runs > bound(w) 0.004, > bound(a) 0.095
+   gated   absorbed fraction at alarm 0.33 [0.25, 0.37] (n=798); at nu+3k* 0.08 [0.05, 0.10] (n=801); absorbed units at alarm 6.7 [1.6, 9.7] (n=801); at nu+3k* 6.7 [1.7, 9.7] (n=801)
+   capped  absorbed fraction at alarm 0.42 [0.35, 0.46] (n=798); at nu+3k* 0.48 [0.46, 0.50] (n=801); absorbed units at alarm 8.6 [2.2, 12.0] (n=801); at nu+3k* 43.9 [11.8, 57.0] (n=801)
+   ewma    absorbed fraction at alarm 0.66 [0.60, 0.75] (n=798); at nu+3k* 0.92 [0.90, 0.94] (n=801); absorbed units at alarm 13.7 [3.8, 18.2] (n=801); at nu+3k* 83.2 [22.4, 110.1] (n=801)
+k=3: delay 20.0 [16.0, 27.0] (n=801), k*(w) 26.5 [20.3, 33.2] (n=801), detected 1.00
+   open steps to alarm 16.0 [12.0, 23.0] (n=801) mean 18.3 max 47; bound(w) 28.7 [21.4, 37.4] (n=801); bound(a) 23.6 [18.7, 30.3] (n=801); tau_g(w) 21.9 [16.8, 27.4] (n=801); share of runs > bound(w) 0.006, > bound(a) 0.055
+   gated   absorbed fraction at alarm 0.23 [0.17, 0.25] (n=798); at nu+3k* 0.06 [0.04, 0.08] (n=801); absorbed units at alarm 4.8 [1.1, 6.6] (n=801); at nu+3k* 4.5 [1.2, 6.8] (n=801)
+   capped  absorbed fraction at alarm 0.28 [0.25, 0.31] (n=798); at nu+3k* 0.32 [0.30, 0.34] (n=801); absorbed units at alarm 6.0 [1.7, 8.3] (n=801); at nu+3k* 26.3 [7.4, 34.2] (n=801)
+   ewma    absorbed fraction at alarm 0.56 [0.49, 0.65] (n=798); at nu+3k* 0.87 [0.83, 0.90] (n=801); absorbed units at alarm 12.1 [3.3, 15.9] (n=801); at nu+3k* 74.0 [18.5, 91.8] (n=801)
+k=5: delay 13.0 [10.0, 18.0] (n=801), k*(w) 15.8 [12.1, 19.8] (n=801), detected 1.00
+   open steps to alarm 10.0 [8.0, 14.0] (n=801) mean 11.8 max 28; bound(w) 18.7 [14.3, 23.9] (n=801); bound(a) 16.6 [13.4, 21.2] (n=801); tau_g(w) 13.0 [10.0, 16.3] (n=801); share of runs > bound(w) 0.001, > bound(a) 0.006
+   gated   absorbed fraction at alarm 0.13 [0.10, 0.15] (n=798); at nu+3k* 0.04 [0.02, 0.05] (n=801); absorbed units at alarm 3.0 [0.7, 4.3] (n=801); at nu+3k* 2.7 [0.7, 4.5] (n=801)
+   capped  absorbed fraction at alarm 0.17 [0.15, 0.19] (n=798); at nu+3k* 0.19 [0.18, 0.21] (n=801); absorbed units at alarm 3.9 [1.1, 5.3] (n=801); at nu+3k* 15.5 [4.5, 20.1] (n=801)
+   ewma    absorbed fraction at alarm 0.43 [0.35, 0.53] (n=798); at nu+3k* 0.79 [0.73, 0.83] (n=801); absorbed units at alarm 9.8 [2.8, 13.0] (n=801); at nu+3k* 65.1 [16.1, 77.2] (n=801)
+per-stream mean open steps > bound(w): share 0.0 ; > bound(a): 0.0
+w (noise units/day): {'min': 0.049, '50%': 0.246, 'max': 0.904}  a: {'min': 0.0, '50%': 0.116, 'max': 0.644}

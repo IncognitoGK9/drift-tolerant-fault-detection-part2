@@ -1,0 +1,94 @@
+{
+ "2.0": {
+  "q": 2.0,
+  "w": 0.06401650429449551,
+  "r": 0.12803300858899103,
+  "kstar": 33.99811184836502,
+  "x_gamma": 6.1035594250181,
+  "x_g": 4.5,
+  "tau_g": 35,
+  "tau_g_leading": 35.08821285855439,
+  "tail_sum_E_Nopen": 41.268689765870555,
+  "theorem_bound": 47.89925297636916,
+  "detected": 1.0,
+  "mean_delay": 41.50333333333333,
+  "gated_c0.5": {
+   "mean_abs_at_alarm": 1.8910570604866246,
+   "mean_abs_at_3kstar": 1.8910570604866246,
+   "fault_size_at_3kstar": 12.675267850310112,
+   "mean_nopen": 33.27,
+   "max_nopen": 47,
+   "pathwise_bound_violations": 0
+  },
+  "gated_c0.2": {
+   "mean_abs_at_alarm": 1.8148350222488296,
+   "mean_abs_at_3kstar": 1.8148350222488296,
+   "fault_size_at_3kstar": 12.675267850310112,
+   "mean_nopen": 33.27,
+   "max_nopen": 47,
+   "pathwise_bound_violations": 0
+  },
+  "capped_c0.5": {
+   "mean_abs_at_alarm": 2.7095292445796955,
+   "mean_abs_at_3kstar": 8.211730939063367,
+   "fault_size_at_3kstar": 12.675267850310112,
+   "mean_nopen": 99.0,
+   "max_nopen": 99,
+   "pathwise_bound_violations": 0
+  },
+  "ewma": {
+   "mean_abs_at_alarm": 2.7095292445796955,
+   "mean_abs_at_3kstar": 8.211730939063367,
+   "fault_size_at_3kstar": 12.675267850310112,
+   "mean_nopen": 99.0,
+   "max_nopen": 99,
+   "pathwise_bound_violations": 0
+  }
+ },
+ "4.0": {
+  "q": 4.0,
+  "w": 0.01875,
+  "r": 0.075,
+  "kstar": 33.99811184836501,
+  "x_gamma": 6.1035594250181,
+  "x_g": 4.5,
+  "tau_g": 35,
+  "tau_g_leading": 35.088212858554385,
+  "tail_sum_E_Nopen": 41.274019427102864,
+  "theorem_bound": 47.899252976369155,
+  "detected": 1.0,
+  "mean_delay": 41.58,
+  "gated_c0.5": {
+   "mean_abs_at_alarm": 1.3891393620513468,
+   "mean_abs_at_3kstar": 1.3891393620513468,
+   "fault_size_at_3kstar": 7.424999999999999,
+   "mean_nopen": 33.123333333333335,
+   "max_nopen": 45,
+   "pathwise_bound_violations": 0
+  },
+  "gated_c0.2": {
+   "mean_abs_at_alarm": 1.3474671841618204,
+   "mean_abs_at_3kstar": 1.3474671841618204,
+   "fault_size_at_3kstar": 7.424999999999999,
+   "mean_nopen": 33.123333333333335,
+   "max_nopen": 45,
+   "pathwise_bound_violations": 0
+  },
+  "capped_c0.5": {
+   "mean_abs_at_alarm": 1.9745643927577574,
+   "mean_abs_at_3kstar": 5.7572365399764855,
+   "fault_size_at_3kstar": 7.424999999999999,
+   "mean_nopen": 99.0,
+   "max_nopen": 99,
+   "pathwise_bound_violations": 0
+  },
+  "ewma": {
+   "mean_abs_at_alarm": 1.9745643927577574,
+   "mean_abs_at_3kstar": 5.7572365399764855,
+   "fault_size_at_3kstar": 7.424999999999999,
+   "mean_nopen": 99.0,
+   "max_nopen": 99,
+   "pathwise_bound_violations": 0
+  }
+ }
+}

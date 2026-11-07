@@ -1,0 +1,16 @@
+envelope: L=0.2 rho=0.05 B=1.0 rho_inf=0.005  -> w=0.1, w_inf=0.01
+--- slow range w_inf < r <= w ---
+  r=0.03 (r/w=0.30, r/w_inf=3) n*=100.0 k=110: E_cap=0.0622  E0(k-ceil n*)=0.0622  E0(k-floor n*)+2Bm=0.1022 lead=0.0536  longest post-onset zero-gap stretch=100 (n*=100.0)  in bracket: True  [1s]
+  r=0.03 (r/w=0.30, r/w_inf=3) n*=100.0 k=120: E_cap=0.4620  E0(k-ceil n*)=0.4620  E0(k-floor n*)+2Bm=0.5020 lead=0.4287  longest post-onset zero-gap stretch=100 (n*=100.0)  in bracket: True  [1s]
+  r=0.03 (r/w=0.30, r/w_inf=3) n*=100.0 k=140: E_cap=3.5606  E0(k-ceil n*)=3.5606  E0(k-floor n*)+2Bm=3.6006 lead=3.4297  longest post-onset zero-gap stretch=100 (n*=100.0)  in bracket: True  [1s]
+  r=0.05 (r/w=0.50, r/w_inf=5) n*=50.0 k=60: E_cap=0.2949  E0(k-ceil n*)=0.2949  E0(k-floor n*)+2Bm=0.3749 lead=0.2546  longest post-onset zero-gap stretch=50 (n*=50.0)  in bracket: True  [0s]
+  r=0.05 (r/w=0.50, r/w_inf=5) n*=50.0 k=70: E_cap=2.1940  E0(k-ceil n*)=2.1940  E0(k-floor n*)+2Bm=2.2740 lead=2.0372  longest post-onset zero-gap stretch=50 (n*=50.0)  in bracket: True  [0s]
+  r=0.05 (r/w=0.50, r/w_inf=5) n*=50.0 k=90: E_cap=16.9165  E0(k-ceil n*)=16.9165  E0(k-floor n*)+2Bm=16.9965 lead=16.2972  longest post-onset zero-gap stretch=50 (n*=50.0)  in bracket: True  [1s]
+  r=0.1 (r/w=1.00, r/w_inf=10) n*=22.2 k=32: E_cap=1.6903  E0(k-ceil n*)=1.3348  E0(k-floor n*)+2Bm=1.9825 lead=1.5585  longest post-onset zero-gap stretch=22 (n*=22.2)  in bracket: True  [0s]
+  r=0.1 (r/w=1.00, r/w_inf=10) n*=22.2 k=42: E_cap=12.9917  E0(k-ceil n*)=11.5530  E0(k-floor n*)+2Bm=13.6034 lead=12.4679  longest post-onset zero-gap stretch=23 (n*=22.2)  in bracket: True  [1s]
+  r=0.1 (r/w=1.00, r/w_inf=10) n*=22.2 k=62: E_cap=101.8291  E0(k-ceil n*)=96.0430  E0(k-floor n*)+2Bm=103.7039 lead=99.7428  longest post-onset zero-gap stretch=22 (n*=22.2)  in bracket: True  [2s]
+--- fast fault r > w (short envelope binds first): E_cap >= E_0^w(k - Lambda/m) and >= E_0^{w_inf}(k - n*_inf) ---
+  r=0.2 Lambda/m=4.0 n*_inf=10.5 k=8: E_cap=0.1083  E_0^w(k-Lambda/m)=0.1083  E_0^winf(k-n*inf)=0.0000
+  r=0.2 Lambda/m=4.0 n*_inf=10.5 k=14: E_cap=1.3378  E_0^w(k-Lambda/m)=1.3333  E_0^winf(k-n*inf)=0.3400
+  r=0.2 Lambda/m=4.0 n*_inf=10.5 k=20: E_cap=8.9535  E_0^w(k-Lambda/m)=5.1530  E_0^winf(k-n*inf)=6.8785
+OK

@@ -1,0 +1,11 @@
+q=2.0: w=0.0640 r=0.1280 k*=34.0 x_gamma=6.10 x_g=4.5 tau_g=35 (leading form 35.1); tail sum 41.3; Theorem 7(b) bound 47.9; detected 1.000, mean delay 41.5  [32s]
+   gated_c0.5  : absorbed at alarm 1.891; at nu+3k* 1.891 of fault 12.675 (15%); open steps mean 33.3 max 47; pathwise bound violations 0
+   gated_c0.2  : absorbed at alarm 1.815; at nu+3k* 1.815 of fault 12.675 (14%); open steps mean 33.3 max 47; pathwise bound violations 0
+   capped_c0.5 : absorbed at alarm 2.710; at nu+3k* 8.212 of fault 12.675 (65%); open steps mean 99.0 max 99; pathwise bound violations 0
+   ewma        : absorbed at alarm 2.710; at nu+3k* 8.212 of fault 12.675 (65%); open steps mean 99.0 max 99; pathwise bound violations 0
+q=4.0: w=0.0187 r=0.0750 k*=34.0 x_gamma=6.10 x_g=4.5 tau_g=35 (leading form 35.1); tail sum 41.3; Theorem 7(b) bound 47.9; detected 1.000, mean delay 41.6  [32s]
+   gated_c0.5  : absorbed at alarm 1.389; at nu+3k* 1.389 of fault 7.425 (19%); open steps mean 33.1 max 45; pathwise bound violations 0
+   gated_c0.2  : absorbed at alarm 1.347; at nu+3k* 1.347 of fault 7.425 (18%); open steps mean 33.1 max 45; pathwise bound violations 0
+   capped_c0.5 : absorbed at alarm 1.975; at nu+3k* 5.757 of fault 7.425 (78%); open steps mean 99.0 max 99; pathwise bound violations 0
+   ewma        : absorbed at alarm 1.975; at nu+3k* 5.757 of fault 7.425 (78%); open steps mean 99.0 max 99; pathwise bound violations 0
+OK
