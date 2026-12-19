@@ -2,7 +2,7 @@
 
 Code, fixed seeds and saved outputs for the paper
 
-> **Z. Ombiro and B. Shibwabo, "How Slow Is Too Slow? II. Level Jumps, Slow Faults and Adaptive References in Drift-Tolerant Sequential Fault Detection,"** submitted to *IEEE Transactions on Signal Processing*, 2026.
+> **Z. Ombiro, B. Shibwabo and A. M. A. Sayed, "How Slow Is Too Slow? II. Level Jumps, Slow Faults and Adaptive References in Drift-Tolerant Sequential Fault Detection,"** submitted to *IEEE Transactions on Signal Processing*, 2026.
 > Strathmore University, Nairobi, Kenya. Corresponding author: Zablon Ombiro (zablon.ombiro@strathmore.edu).
 
 Companion paper and code: **Part I** — the blind spot, the effective-rate delay law and the least-favourable-pair scan — https://github.com/IncognitoGK9/drift-tolerant-fault-detection-part1
@@ -112,7 +112,7 @@ Python 3.10+, `numpy`, `pandas`, `scipy`, `scikit-learn`; `cvxpy` with the Clara
 
 ```bibtex
 @unpublished{ombiro2026howslowII,
-  author = {Ombiro, Zablon and Shibwabo, Bernard},
+  author = {Ombiro, Zablon and Shibwabo, Bernard and Sayed, Ahmed M. A.},
   title  = {How Slow Is Too Slow? {II}. Level Jumps, Slow Faults and Adaptive References in Drift-Tolerant Sequential Fault Detection},
   note   = {Submitted to IEEE Transactions on Signal Processing},
   year   = {2026}
