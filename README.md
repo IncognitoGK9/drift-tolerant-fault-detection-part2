@@ -1,9 +1,11 @@
 # Drift-Tolerant Fault Detection — Part II: level jumps, slow faults and adaptive references
 
+> **Now one paper.** Parts I and II have been merged into "How Slow Is Too Slow? The Price of Tolerating Drift in Sequential Fault Detection." The experiments of the merged paper, with a table that links each result to its script, are in [`merged_paper/`](https://github.com/IncognitoGK9/drift-tolerant-fault-detection-part1/tree/main/merged_paper) in the part 1 repository. The text below describes the second part as it was before the merger. Its level-jump simulation is used in the merged paper; its real-data tables, the drift budget and the narrower-base results are not.
+
 Code, fixed seeds and saved outputs for the paper
 
-> **Z. Ombiro, B. Shibwabo and A. M. A. Sayed, "How Slow Is Too Slow? II. Level Jumps, Slow Faults and Adaptive References in Drift-Tolerant Sequential Fault Detection,"** submitted to *IEEE Transactions on Signal Processing*, 2026.
-> Strathmore University, Nairobi, Kenya. Corresponding author: Zablon Ombiro (zablon.ombiro@strathmore.edu).
+> **Z. Ombiro, B. Shibwabo and A. M. Abdelmoniem, "How Slow Is Too Slow? II. Level Jumps, Slow Faults and Adaptive References in Drift-Tolerant Sequential Fault Detection,"** manuscript, 2026.
+> Strathmore University, Nairobi, Kenya; Queen Mary University of London, UK. Corresponding author: Zablon Ombiro (zablon.ombiro@strathmore.edu).
 
 Companion paper and code: **Part I** — the blind spot, the effective-rate delay law and the least-favourable-pair scan — https://github.com/IncognitoGK9/drift-tolerant-fault-detection-part1
 
@@ -11,7 +13,7 @@ Companion paper and code: **Part I** — the blind spot, the effective-rate dela
 
 ## 1. Where Part II starts
 
-Part I showed that a sequential detector which tolerates normal drift of width `w` cannot see a fault slower than `w`, and that just above this blind spot the minimax detection delay is `k* = (6 log γ / (I r_eff²))^{1/3}` with the effective rate `r_eff = r − √(r w)`, attained by a scan that needs neither the fault rate `r` nor the width `w`. Part II extends this to the situations a deployed monitor actually meets: streams that use only part of the allowance, normal level jumps, slow faults that must be accepted day by day but not for ever, and references that are themselves updated from the data.
+Part I showed that a sequential detector which tolerates normal drift of width `w` cannot see a fault slower than `w`, and that just above this blind spot the minimax detection delay is `k* = (6 log γ / (I r_eff²))^{1/3}` with the effective rate `r_eff = r − √(r w)`, attained by a scan. Part II extends this to the situations a deployed monitor actually meets: streams that use only part of the allowance, normal level jumps, slow faults that must be accepted day by day but not for ever, and references that are themselves updated from the data.
 
 ## 2. Results and what checks them
 
@@ -112,9 +114,9 @@ Python 3.10+, `numpy`, `pandas`, `scipy`, `scikit-learn`; `cvxpy` with the Clara
 
 ```bibtex
 @unpublished{ombiro2026howslowII,
-  author = {Ombiro, Zablon and Shibwabo, Bernard and Sayed, Ahmed M. A.},
+  author = {Ombiro, Zablon and Shibwabo, Bernard and Abdelmoniem, Ahmed M.},
   title  = {How Slow Is Too Slow? {II}. Level Jumps, Slow Faults and Adaptive References in Drift-Tolerant Sequential Fault Detection},
-  note   = {Submitted to IEEE Transactions on Signal Processing},
+  note   = {Manuscript},
   year   = {2026}
 }
 ```
