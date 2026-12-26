@@ -1,6 +1,6 @@
 # Drift-Tolerant Fault Detection — Part II: level jumps, slow faults and adaptive references
 
-> **Now one paper.** Parts I and II have been merged into "How Slow Is Too Slow? The Price of Tolerating Drift in Sequential Fault Detection." The experiments of the merged paper, with a table that links each result to its script, are in [`merged_paper/`](https://github.com/IncognitoGK9/drift-tolerant-fault-detection-part1/tree/main/merged_paper) in the part 1 repository. The text below describes the second part as it was before the merger. Its level-jump simulation is used in the merged paper; its real-data tables, the drift budget and the narrower-base results are not.
+> **Merged version.** Parts I and II were later merged into one paper. Its code and results are in a separate repository: https://github.com/IncognitoGK9/drift-tolerant-fault-detection. This repository belongs to the original part and is kept as it was.
 
 Code, fixed seeds and saved outputs for the paper
 
